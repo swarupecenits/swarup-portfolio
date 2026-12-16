@@ -638,6 +638,26 @@ export const projects = [
     webapp: "https://www.incand.co.in/",
   },
   {
+    id: 35,
+    title: "CLEORA Storage Cleaner",
+    date: "Dec 2026",
+    description:
+      "A native Android storage cleaner built with Kotlin and Jetpack Compose that shows exactly what fills your phone and helps you free space safely. The home screen draws your device as a phone filled with what occupies it, from system data to apps, videos and photos, next to used and free space and a storage health score. One incremental scan engine powers everything: exact duplicates are matched by content with CRC32 and SHA-256, look-alike shots and bursts by perceptual hashing, and dedicated sections surface large videos, images and files, old screenshots and WhatsApp and Telegram leftovers, including hidden status folders. SwipeClean reviews your gallery one photo at a time, swipe left to clear and right to keep, while Smart Cleanup suggests what is safe to remove. Nothing is deleted without your confirmation and photos go to the system trash first. Everything is analysed on the phone with no internet permission, no ads and no tracking, in light and dark themes with smooth, predictive-back navigation.",
+    image:
+      "https://res.cloudinary.com/dagggqd6g/image/upload/v1797405032/CLEORA-thumbnail_mhvwkg.png",
+    tags: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Material 3",
+      "Hilt",
+      "Room",
+      "Coroutines",
+    ],
+    category: "mobile",
+    github: "https://github.com/swarupecenits/Cleora.git",
+    webapp: "https://docs.google.com/uc?export=download&id=10q2RnyRvNgdorxgsDEl24tRPeNWvi-an",
+  },
+  {
     id: 34,
     title: "Thrum Music Player",
     date: "Nov 2026",
